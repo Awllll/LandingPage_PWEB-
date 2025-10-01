@@ -1,0 +1,111 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #e461cc, #ffd277); /* ungu → pink */
+  box-shadow: 0px 2px 10px rgba(0,0,0,0.15);
+}
+.navbar-brand, .nav-link {
+  color: rgb(244, 243, 237) !important;
+  font-weight: bold;
+}
+
+#home {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(135deg, #e056fd, #ff7979);
+  color: white;
+}
+#home h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+#home p {
+  font-size: 1.2rem;
+}
+
+#products {
+  padding: 60px 0;
+  background: linear-gradient(135deg, #ff7979, #f0932b); 
+  color: #333;
+}
+#products h2 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+
+#products .product-img {
+  width: 100%;
+  height: 250px;       
+  object-fit: cover;   
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+}
+
+#about {
+  padding: 60px 0;
+  background: linear-gradient(135deg, #f99cef, #f9c873); 
+  text-align: center;
+  color: #ffecec;
+}
+
+
+#testimonials {
+  padding: 60px 0;
+  background: linear-gradient(135deg, #ff88e9, hwb(53 45% 3%)); 
+  color: #fff;
+}
+.testimonial {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+  margin: 15px 0;
+  color: #333;
+}
+
+
+#order {
+  padding: 60px 0;
+  background: linear-gradient(135deg, #ff7979, #9d44ad); 
+  text-align: center;
+  color: white;
+}
+#order h2 {
+  margin-bottom: 20px;
+}
+
+#contact {
+  padding: 60px 0;
+  background: linear-gradient(135deg, #d96bef, #fa59d2); 
+  text-align: center;
+  color: white;
+}
+#contact a {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #ff6b81; 
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+}
+#contact a:hover {
+  background: #e056fd; 
+}
+
+footer {
+  background: #ad4496; 
+  color: white;
+  padding: 20px 10px;
+  text-align: center;
+}
